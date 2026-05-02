@@ -1,0 +1,25 @@
+{
+  "name": "configuration-validator",
+  "version": "1.0.0",
+  "description": "Configuration Validator with AI Review - validates game level configurations using schema validation and LLM analysis",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --forceExit",
+    "docker:up": "node start.js up",
+    "docker:up:build": "node start.js up --build",
+    "docker:down": "node start.js down",
+    "docker:restart": "node start.js restart"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
